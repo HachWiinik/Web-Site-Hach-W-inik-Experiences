@@ -1,20 +1,23 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Hach Wíinik Experiences
 
-# Run and deploy your AI Studio app
+Portada editorial y comercial de Hach Wíinik Experiences. La experiencia conecta el catálogo de viajes con un centro de conocimiento, productos culturales y canales directos de contacto.
 
-This contains everything you need to run your app locally.
+## Ejecutar localmente
 
-View your app in AI Studio: https://ai.studio/apps/drive/1fmC1bJnuBhrhr6ttBHXp7x_lnbuAeZ_B
+```bash
+npm install
+npm run dev
+```
 
-## Run Locally
+Para crear una compilación de producción:
 
-**Prerequisites:**  Node.js
+```bash
+npm run build
+npm run preview
+```
 
+El proyecto no necesita una clave de IA para la portada pública. Los datos de precios, horarios, disponibilidad, accesos, permisos y requisitos se solicitan antes de reservar y no se presentan como información fija.
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## Fuentes editoriales conectadas
+
+El registro de conexiones está en [`content/knowledge-map.md`](content/knowledge-map.md). Incluye el proyecto de Calendarios Ancestrales, la página de Año Nuevo Maya, su blog y el estado del mapa territorial cuyo enlace requiere actualización.
